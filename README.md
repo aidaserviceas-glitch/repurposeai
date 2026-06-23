@@ -33,3 +33,15 @@ Paste any content (blog post, video script, newsletter, podcast notes) → get p
 ## Topics
 
 `content-repurposing` `social-media` `content-marketing` `ai-writing` `instagram` `linkedin` `twitter` `tiktok` `content-creator` `ai-tools`
+
+## Other BaseAI Tools
+
+- [ReviewReply](https://reviewreply.pages.dev) — AI replies to Google/TripAdvisor/Airbnb reviews
+- [HostAI](https://hostai.pages.dev) — Airbnb/STR listing optimizer
+- [ContentBase](https://contentbase-crw.pages.dev) — Etsy/Shopify listing optimizer
+- [ProposalAI](https://proposalai-app.pages.dev) — Freelance proposal generator
+- [JobPostAI](https://jobpostai-app.pages.dev) — Job posting writer
+- [InvoiceChaser](https://invoicechaser-app.pages.dev) — Invoice payment reminder generator
+- [RepurposeAI](https://repurposeai-v2.pages.dev) — Turn one piece of content into 10
+
+All free to start, no signup. Full suite at [baseaitools.com](https://baseaitools.com).
